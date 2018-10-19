@@ -8,7 +8,7 @@
 | 接口数据类型 | 请求方法 | 类型     | 描述  | 需要验签  |
 | ------------ | ----- | ------ | ----- | ----- | 
 | 系统信息       | [GET /v1/pub/timestamp](#查询当前系统时间)  | GET | 查询当前系统时间  |N | 1
-| 交易品种信息       | [GET /v1/pub/symbols](#get-v1pubsymbols-交易品种的计价货币及报价精度)  | GET | 交易品种的计价货币和报价精度  |N |1
+| 交易品种信息       | [GET /v1/pub/symbols](#get-v1pubsymbols-查询exshell支持的所有交易对及精度)  | GET | 交易品种的计价货币和报价精度  |N |1
 | 交易品种信息       | [GET /v1/pub/currencies](#交易币种列表)  | GET | 交易币种列表  |N | 1
 | 市场行情       | [GET /v1/mkt/last24hr](#单个交易对最新成交记录)  | GET | 单个symbol最新成交记录 | N |1
 | 市场行情       | [GET /v1/mkt/tradeHistory](#单个交易对批量成交记录)  | GET | 单个symbol批量成交记录 | N |1
