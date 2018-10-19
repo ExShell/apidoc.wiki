@@ -1,3 +1,5 @@
+**# API调用请求说明# **
+
 * POST请求头信息中必须声明 Content-Type:application/json;GET请求头信息中必须声明 Content-Type:application/x-www-form-urlencoded。(中文用户建议设置 Accept-Language:zh-cn)。
 * 所有调用需要按照API的说明进行参数封装，并以GET或者POST的方式提交。
 * 所有请求必须使用https。
