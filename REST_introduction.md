@@ -1,4 +1,4 @@
-**# RESTful API 简介**
+# RESTful API 简介
 
 ExShell为程序交易用户提供了一套全新的API，可以使用户快速的接入ExShell主交易站点的交易系统。
 
