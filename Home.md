@@ -10,6 +10,6 @@
 
 ExShell REST API 文档
 
-* [RESTful API 简介](https://github.com/ExShell/apidoc/wiki/REST_introduction)
+* [RESTful API 简介](https://github.com/ExShell/apidoc/wiki/RESTful-API)
 * [API Reference](https://github.com/ExShell/apidoc/wiki/REST_API-Reference)
 
