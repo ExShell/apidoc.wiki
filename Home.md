@@ -1,4 +1,4 @@
-## 亲爱的ExSheller
+### 亲爱的ExSheller
 
 币贝(ExShell)的健康快速成长需要每一个ExSheller的努力。真诚的期待您发挥自身优势，和我们一起壮大ExShell。
 
@@ -12,7 +12,7 @@ support@exshell.com
 
 接口技术文档：https://github.com/ExShell/apidoc/wiki
 
-## 关于币贝：
+### 关于币贝：
 
 币贝(ExShell)———全球领先的数字金融交易所，作为“传统金融向数字。
 金融”进化的推动者，秉承公平、公正的原则，为全球价值投资者提供安全、稳定、高效、透明的数字金融服务。
