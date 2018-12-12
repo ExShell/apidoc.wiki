@@ -29,7 +29,7 @@ ExShell为程序交易用户提供了一套全新的API，可以使用户快速�
 ## API签名运算
 为了防止API请求在Internet传输的时候被篡改，我们要求用户在每个API请求中带上签名，以此来校检请求是否被修改过。通常来说一个合法的请求由以下几个部分组成：
 
-* 方法请求地址 即访问服务器地址加上方法名。如api.exshell.io/v1/priv/orders。
+* 方法请求地址 即访问服务器地址加上方法名。如api.exshell.com/v1/priv/orders。
 * API 访问密钥（AccessKeyId）即您申请的APIKEY中的AccessKey。
 * 签名协议版本（SignatureVersion），我们使用2。
 * 签名方法（SignatureMethod） 用户计算签名的基于哈希的协议，我们使用HmacSHA256。
@@ -40,7 +40,7 @@ ExShell为程序交易用户提供了一套全新的API，可以使用户快速�
 例如：
 
 ```
-https://api.exshell.io/v1/priv/orders? 
+https://api.exshell.com/v1/priv/orders? 
 AccessKeyId=e2******-99y*******-84******-7********
 &SignatureVersion=2
 &order-id=12347776655
@@ -56,7 +56,7 @@ GET\n
 ```
 2. 添加小写的访问地址，后面添加换行符\n
 ```
-api.exshell.io\n
+api.exshell.com\n
 ```
 3. 按照ASCII码的顺序对参数名进行排序(使用 UTF-8 编码，且进行了 URI 编码，十六进制字符必须大写，如‘:’会被编码为'%3A'，空格被编码为'%20')。 
 例如，下面是请求参数的原始顺序：
@@ -86,7 +86,7 @@ AccessKeyId=e2******-99y*******-84******-7********&SignatureMethod=HmacSHA256&Si
 
 ```
 GET\n
-api.exshell.io\n
+api.exshell.com\n
 AccessKeyId=e2******-99y*******-84******-7********&SignatureMethod=HmacSHA256&SignatureVersion=2&Timestamp=2018-10-18T14%3A18%3A20&order-id=12347776655
 ```
 使用上述最终的签名字符串和密钥（SecretKey）进行签名
@@ -99,7 +99,7 @@ ew******-c8*******-xs********jk********
 ```
 最后发送到服务端的请求如下：
 ```
-https://api.exshell.io/v1/priv/orders?AccessKeyId=e2******-99y*******-84******-7********&SignatureMethod=HmacSHA256&SignatureVersion=2&Timestamp=2018-10-18T14%3A18%3A20&order-id=12347776655&Signature=458FHGusllUDLlywqqTTAAAZXXXos-8ss9+sXUUOCJ97=
+https://api.exshell.com/v1/priv/orders?AccessKeyId=e2******-99y*******-84******-7********&SignatureMethod=HmacSHA256&SignatureVersion=2&Timestamp=2018-10-18T14%3A18%3A20&order-id=12347776655&Signature=458FHGusllUDLlywqqTTAAAZXXXos-8ss9+sXUUOCJ97=
 
 
 
@@ -109,7 +109,7 @@ https://api.exshell.io/v1/priv/orders?AccessKeyId=e2******-99y*******-84******-7
 * [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
     * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [API Reference](http://onevcat.github.com/Kingfisher/)
 
 ## Migration Guide
 
@@ -130,4 +130,4 @@ https://api.exshell.io/v1/priv/orders?AccessKeyId=e2******-99y*******-84******-7
 ```
 
 
-[Installation](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide) - [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet) - [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ) - [API Reference](http://onevcat.github.io/Kingfisher/)
+[Installation](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide) - [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet) - [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ) - [API Reference](http://onevcat.github.com/Kingfisher/)
