@@ -6,7 +6,7 @@ ExShell为程序交易用户提供了一套全新的API，可以使用户快速�
 
 | API功能 | 适用交易对 |  适用站点 | 访问URL |
 | ------- | -------- | -------- | ------ |
-| 交易及行情| 主站所有交易对 | ExShell主站 | [https://api.exshell.io/v1](https://api.exshell.io/v1)|
+| 交易及行情| 主站所有交易对 | ExShell主站 | [https://api.exshell.io/v1](https://api.exshell.com/v1)|
 
 
 通过RESTful API用户可以实现以下功能:
